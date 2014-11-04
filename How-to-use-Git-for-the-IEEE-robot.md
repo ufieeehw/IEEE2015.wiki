@@ -25,17 +25,17 @@ Git can do a lot of really complex stuff, but you don't need to worry about all 
 
 To see what has been changed by other people on github, do
 ```
-git fetch #This gets all of the changes
-git status #This tells you what those changes are, if it says you are 1 or more commits behind master (Master meaning the repository stored on github), then you have to pull
-git pull #This downloads other people's changes. Always Do this before committing anything!
+git fetch # This gets all of the changes
+git status # This tells you what those changes are, if it says you are 1 or more commits behind master (Master meaning the repository stored on github), then you have to pull
+git pull # This downloads other people's changes. Always Do this before committing anything!
 ```
 
 To add your own changes, do
 ```
-git pull #Downloads other people's changes. Doing this first avoids integration issues.
-git add -A #Adds all of the changes that you have made to your next commit. You can also add files on an individual basis.
-git commit #Your terminal will become a text editor, write a message explaining what changes you made and then save them.
-git push #Upload your changes to github.
+git pull # Downloads other people's changes. Doing this first avoids integration issues.
+git add -A # Adds all of the changes that you have made to your next commit. You can also add files on an individual basis.
+git commit # Your terminal will become a text editor, write a message explaining what changes you made and then save them.
+git push # Upload your changes to github.
 ```
 
 - Commit means "Make a snapshot of the code at this moment and save it." In short, the changes you commit are the ones that will go to github. You can choose which files to commit by doing git add (filename) or git add -A to add everything you've changed.
