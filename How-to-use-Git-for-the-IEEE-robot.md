@@ -1,3 +1,12 @@
+# Please Review
+[How to write a commit message](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+[How to branch and merge](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+These are both important and you will be expected to follow these guides religiously. 
+
+Keep in mind that in IEEE, we follow a convention of prepending commits with a topic, like "XMega: Fix callback bug" or "Arm: Implement inverse kinematics". This is extremely important in projects this large.
+
+# Git
+
 So let's say you've written some code, and it's beautiful, and it works. How do you add it to git? What the hell is this git thing Jacob keeps raving about?
 
 All of the robot-related code (whether it runs on the physical robot or not) lives here https://github.com/ufieeehw/IEEE2015
@@ -34,7 +43,7 @@ To add your own changes, do
 ```
 git pull # Downloads other people's changes. Doing this first avoids integration issues.
 git add -A # Adds all of the changes that you have made to your next commit. You can also add files on an individual basis.
-git commit # Your terminal will become a text editor, write a message explaining what changes you made and then save them.
+git commit # Your terminal will become a text editor, write a message explaining what changes you made and then save them. In IEEE, ALWAYS prepend your commit with a topic, like "Arm: Add inverse kinematics"
 git push # Upload your changes to github.
 ```
 
