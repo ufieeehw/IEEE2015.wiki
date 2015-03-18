@@ -6,6 +6,6 @@
 * Do things the hard way, so that we learn
 * Do not fear complexity
 * But at the same time, don't do something in a complex way for no reason. Do it because the end result is more reliable
-
+* NO bullshit tasks for new people. Trust them immediately.
 
 
