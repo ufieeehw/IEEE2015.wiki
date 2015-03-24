@@ -6,5 +6,10 @@
 6. Plug in the small connector (charge indicator) into a corresponding 4-pin connector on the charger (IMPORTANT! Do not plug it into any other connector! Will start a fire!)
 7. Press and hold "Start"
 
-Wait 1 hr, and pull it out
+Wait until the the charger starts beeping (indicating that the charge cycle is done). This should take about 1 hour, but may end sooner if the batteries are only partially discharged.
+
+DO NOT OVERCHARGE THE BATTERIES OR YOU WILL START A FIRE! -- AND NEVER _**EVER**_ LEAVE THE BATTERIES CHARGING UNATTENDED. 
+
+Press and hold the "Stop" button, and disconnect both battery connectors from the charger.
+
 Do not let the batteries fall below TEN volts. This will permanently damage the LiPos, and they will not be usable again.
