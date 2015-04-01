@@ -19,8 +19,17 @@ Port E:
 * PIN1 - G1 Red    - M1INA
 * PIN2 - G1 Green  - M1INB
 * PIN3 - G1 Yellow - M1PWM
-
 * PIN4 - G2 Yellow - M2PWM
 * PIN5 - G2 Green  - M2INB
 * PIN6 - G2 Red    - M2INA
 * PIN7 - G2 Black  - M2EN
+
+Port F:
+* PIN0 - B1 Black  - M1EN
+* PIN1 - B1 Red    - M1INA
+* PIN2 - B1 Green  - M1INB
+* PIN3 - B1 Yellow - M1PWM
+* PIN4 - B2 Yellow - M2PWM
+* PIN5 - B2 Green  - M2INB
+* PIN6 - B2 Red    - M2INA
+* PIN7 - B2 Black  - M2EN
