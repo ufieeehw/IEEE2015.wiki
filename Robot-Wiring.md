@@ -1,6 +1,6 @@
-# Motor Wiring Guide
-## Motors
-### Encoders
+# Robot Wiring Guide
+## XMEGA
+### Motor Encoders
 Port A:
 * PIN1 - LR Green
 * PIN2 - LF Blue
