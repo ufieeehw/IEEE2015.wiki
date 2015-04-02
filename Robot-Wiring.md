@@ -1,5 +1,8 @@
 # Robot Wiring Guide
 ## XMEGA
+### JTAG
+The green wire on the connected JTAG cable is pin 1.
+
 ### Motor Encoders
 Port A:
 * PIN1 - LR Green
