@@ -41,9 +41,12 @@ git pull # This downloads other people's changes. Always Do this before committi
 
 To add your own changes, do
 ```
-git pull # Downloads other people's changes. Doing this first avoids integration issues.
-git add -A # Adds all of the changes that you have made to your next commit. You can also add files on an individual basis.
+git status
+git add (filepath) # Adds the changes that you have made to your next commit. Always be sure to add files on an individual basis
 git commit # Your terminal will become a text editor, write a message explaining what changes you made and then save them. In IEEE, ALWAYS prepend your commit with a topic, like "Arm: Add inverse kinematics"
+git stash
+git pull --rebase
+git stash apply
 git push # Upload your changes to github.
 ```
 
